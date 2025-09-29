@@ -1,0 +1,17 @@
+@model PrescriptionApp.Models.Prescription
+@{
+    Layout = "_Layout";
+    ViewData["Title"] = "Delete Prescription";
+}
+
+<h1>Delete Prescription</h1>
+
+<div class="alert alert-warning">
+    Are you sure you want to delete <strong>@Model.MedicationName</strong> (requested @Model.RequestTime.ToString("MM/dd/yyyy HH:mm"))?
+</div>
+
+<form asp-action="DeleteConfirmed" asp-controller="Prescription" method="post" class="mb-3">
+    <input type="hidden" asp-for="PrescriptionId" />
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a asp-controller="Home" asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>

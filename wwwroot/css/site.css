@@ -1,0 +1,45 @@
+/* site.css */
+:root {
+    --primary: #0b62d2;
+    --accent: #00b4d8;
+    --muted: #6c757d;
+    --card-bg: #ffffff;
+}
+
+body {
+    background: linear-gradient(180deg, #f6fbff, #ffffff);
+    font-family: Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #222;
+}
+
+.navbar-brand img {
+    height: 34px;
+    width: auto;
+    filter: drop-shadow(0 1px 1px rgba(0,0,0,0.06));
+}
+
+/* Card look */
+.card {
+    border: none;
+    border-radius: 12px;
+    background: var(--card-bg);
+}
+
+.btn-primary {
+    background: linear-gradient(90deg,var(--primary), #0b8de0);
+    border: none;
+    box-shadow: 0 2px 6px rgba(11, 99, 210, 0.12);
+}
+
+.table thead {
+    background: linear-gradient(90deg, rgba(11,99,210,0.05), rgba(0,180,216,0.02));
+}
+
+.footer {
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+@media (max-width: 576px) {
+    .navbar-brand span { font-size: 0.95rem; }
+    .card { padding: 1rem; }
+}
